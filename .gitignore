@@ -1,0 +1,16 @@
+# Secrets and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+
+# Never commit real business/contact databases
+*.sqlite
+*.sqlite3
+*.db
+udyogkart.db
+
+# Local exports/logs
+*.csv
+*.log
